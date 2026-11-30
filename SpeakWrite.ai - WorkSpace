@@ -1,0 +1,35 @@
+# SpeakWrite.ai — AI Workspace App
+
+[![Offline-First](https://img.shields.io/badge/Architecture-Offline--First-2ea44f?style=for-the-badge)](https://github.com/your-username/speakwrite-ai-workspace)
+[![Local LLM](https://img.shields.io/badge/Inference-LM%20Studio%20Ready-0078D4?style=for-the-badge)](https://lmstudio.ai/)
+[![Curriculum](https://img.shields.io/badge/Track-14--Module%20AI%20Academy-8A2BE2?style=for-the-badge)](#curriculum--resources)
+[![License](https://img.shields.io/badge/License-MIT-orange?style=for-the-badge)](#license)
+
+An offline-first AI workspace and educational hub built for **SpeakWrite.ai** (`SPEAKWRITE AI - Offline Studies Program`). Designed to deliver uninterrupted AI workflows, structured prompt engineering, and local model inference even in low-connectivity or intermittent-power environments.
+
+---
+
+## Key Features
+
+* **Offline-First Local Inference:** Connects seamlessly to local LLM servers (such as **LM Studio**) so students, writers, and educators can run prompts without relying on constant internet access.
+* **Curated Prompt & Template Library:** Includes built-in access to structured prompt kits—including the 55-card *SpeakWrite.ai - AI Template Collections*—for writing, research, and curriculum exercises.
+* **Dual-Track Learning Workspace:** Supports separated student and instructor workflows aligned with the 14-module **SpeakWrite.ai Tech Academy** curriculum.
+* **Lightweight & Portable:** Built with clean HTML, CSS, and JavaScript alongside local retrieval pipelines so it runs reliably on standard laptops without heavy cloud dependencies.
+
+---
+
+## Project Structure
+
+```text
+speakwrite-ai-workspace/
+├── index.html                 # Main workspace entry point
+├── assets/
+│   ├── css/                   # Responsive offline-ready stylesheets
+│   ├── js/                    # Local API connector & UI state logic
+│   └── icons/                 # Brand and UI assets
+├── templates/
+│   └── prompt-cards.json      # Structured prompt kit & template definitions
+├── docs/
+│   ├── setup-guide.md         # Local server & LM Studio configuration
+│   └── curriculum-map.md      # Alignment with SpeakWrite.ai modules
+└── README.md
